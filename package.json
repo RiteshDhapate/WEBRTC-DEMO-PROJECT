@@ -1,0 +1,25 @@
+{
+  "name": "webrtc-video-calling-app",
+  "version": "1.0.0",
+  "description": "**Media Stream Negotiation: **\r WebRTC involves negotiating media streams between peers. The addTrack() method is used to add audio and video tracks from the local stream to the peer connection. These tracks are then negotiated between peers during the offer/answer exchange to establish a common media format for communication.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/riteshdhapate966/webrtc-video-calling-app.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/riteshdhapate966/webrtc-video-calling-app/issues"
+  },
+  "homepage": "https://github.com/riteshdhapate966/webrtc-video-calling-app#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3"
+  }
+}
